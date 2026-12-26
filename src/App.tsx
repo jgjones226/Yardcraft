@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { calculateJob } from './calc/concrete'
 import { MaterialsPanel } from './components/MaterialsPanel'
 import { CostPanel } from './components/CostPanel'
+import { EtsyHeroCta } from './components/EtsyCta'
 import { Overview } from './components/Overview'
 import { QuotePanel } from './components/QuotePanel'
 import { QuoteView } from './components/QuoteView'
@@ -102,6 +103,8 @@ export default function App() {
         </div>
         <p className="topbar-note">Job-site yardage, trucks, and customer quotes.</p>
       </header>
+
+      {showQuote ? null : <EtsyHeroCta />}
 
       <SummaryCards totals={totals} />
 

@@ -331,6 +331,51 @@ textarea {
   color: var(--amber);
 }
 
+.etsy-cta-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border: 1px solid #8a6a22;
+  border-radius: 12px;
+  background: #2a2416;
+  color: var(--amber);
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+}
+
+.etsy-cta-hero:hover,
+.etsy-cta-hero:focus-visible {
+  background: #3a3018;
+}
+
+.offer-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.etsy-workbook .etsy-cta-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 8px;
+  text-decoration: none;
+}
+
+@media (min-width: 720px) {
+  .offer-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+  }
+
+  .offer-grid .panel {
+    margin: 12px 0;
+  }
+}
+
 .saved-list {
   list-style: none;
   padding: 0;
@@ -456,15 +501,20 @@ textarea {
   }
 
   .no-print,
+  .etsy-cta,
+  .etsy-cta-hero,
+  .etsy-workbook,
+  .offer-grid,
   .summary-grid,
   .topbar,
   .toolbar,
   .panel,
-  .quote-mode .quote-sheet {
+  .quote-mode > .quote-sheet {
     display: none !important;
   }
 
-  .print-only {
+  .print-only,
+  .print-only .quote-sheet {
     display: block !important;
   }
 

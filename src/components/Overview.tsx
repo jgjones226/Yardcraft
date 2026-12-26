@@ -1,3 +1,5 @@
+import { EtsyWorkbookCard } from './EtsyCta'
+
 export function Overview() {
   return (
     <>
@@ -17,20 +19,23 @@ export function Overview() {
         </ul>
       </section>
 
-      <section className="panel pro no-print" id="pro">
-        <p className="eyebrow">Pro Plan</p>
-        <h2>$19/mo — Coming Soon</h2>
-        <p>
-          Pro will add crew sharing, saved customer books, and extra quote branding. This preview
-          stays free on your device. There is no checkout yet.
-        </p>
-        <ul>
-          <li>Shared estimate history across phones</li>
-          <li>Logo upload on printed quotes</li>
-          <li>CSV export of job takeoffs</li>
-        </ul>
-        <p className="coming-soon">Coming soon</p>
-      </section>
+      <div className="offer-grid no-print" id="templates">
+        <EtsyWorkbookCard />
+        <section className="panel pro no-print" id="pro">
+          <p className="eyebrow">Pro Plan</p>
+          <h2>$19/mo — Coming Soon</h2>
+          <p>
+            Pro will add crew sharing, saved customer books, and extra quote branding. This preview
+            stays free on your device. There is no checkout yet.
+          </p>
+          <ul>
+            <li>Shared estimate history across phones</li>
+            <li>Logo upload on printed quotes</li>
+            <li>CSV export of job takeoffs</li>
+          </ul>
+          <p className="coming-soon">Coming soon</p>
+        </section>
+      </div>
     </>
   )
 }
